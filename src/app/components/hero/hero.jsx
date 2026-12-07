@@ -6,8 +6,8 @@ export default async function Hero({ heroNumber }) {
 
     return (
         <>
-            <section className='hero'>
-                <div className='hero__content'>
+            <section className={(heroNumber == 0) ? "hero" : (heroNumber == 1) ? "scndHero" : "thirdHero"}>
+                <div className={(heroNumber == 0) ? "hero__content" : (heroNumber == 1) ? "scndHero__content" : "thirdHero__content"}>
                     <h1>
                         {adopts[heroNumber].title}
                     </h1>

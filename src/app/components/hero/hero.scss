@@ -36,3 +36,81 @@
         }
     }
 }
+
+.scndHero {
+    display: flex;
+    margin: 0 5rem;
+    background-color: #193F32;
+    border-radius: 3rem;
+    height: 22vw;
+
+    &__content {
+        padding: 3vw;
+
+        flex: 6;
+
+        h1 {
+            font-size: 48px;
+            color: #F7F6EF;
+            padding-bottom: 1rem;
+        }
+
+        p {
+            color: #F7F6EF;
+            font-size: 21px;
+            padding-bottom: 0;
+        }
+    }
+
+    &__imgWrapper {
+        flex: 5;
+        overflow: hidden;
+
+        img {
+            border-radius: 0 3rem 3rem 0;
+            object-fit: cover;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+.thirdHero {
+    display: flex;
+    margin: 0 5rem;
+    background-color: #193F32;
+    border-radius: 3rem;
+    height: 22vw;
+
+    &__content {
+        padding: 3vw;
+
+        flex: 6;
+
+        h1 {
+            font-size: 48px;
+            color: #F7F6EF;
+            padding-bottom: 1rem;
+        }
+
+        p {
+            color: #F7F6EF;
+            font-size: 21px;
+            padding-bottom: 0;
+        }
+    }
+
+    &__imgWrapper {
+        flex: 5;
+        overflow: hidden;
+
+        img {
+            border-radius: 0 3rem 3rem 0;
+            object-fit: cover;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

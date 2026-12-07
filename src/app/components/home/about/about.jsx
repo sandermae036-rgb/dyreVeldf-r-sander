@@ -11,12 +11,14 @@ export default async function About() {
         <>
             <section className='aboutUs'>
                 {aboutUs.map((info, index) => {
-                    <div key={index}>
-                        <h3>{info.title}</h3>
-                        <p>
-                            {info.content}
-                        </p>
-                    </div>
+                    return (
+                        <div key={index}>
+                            <h3>{info.title}</h3>
+                            <p>
+                                {info.content}
+                            </p>
+                        </div>
+                    )
                 })}
             </section>
         </>
