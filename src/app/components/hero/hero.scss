@@ -1,0 +1,38 @@
+.hero {
+    display: flex;
+    margin: 0 5rem;
+    background-color: #E6EDDF;
+    border-radius: 3rem;
+    height: 34vw;
+
+    &__content {
+        padding: 3vw;
+
+        flex: 4;
+
+        h1 {
+            font-size: 4.3vw;
+            color: #193F32;
+            padding-bottom: 1rem;
+        }
+
+        p {
+            color: #41574C;
+            font-size: 1.53vw;
+            padding-bottom: 0;
+        }
+    }
+
+    &__imgWrapper {
+        flex: 5;
+        overflow: hidden;
+
+        img {
+            border-radius: 0 3rem 3rem 0;
+            object-fit: cover;
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

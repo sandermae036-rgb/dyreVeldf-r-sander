@@ -1,9 +1,9 @@
+import HomeMain from "./components/home/homeMain";
+
 export default function Home() {
   return (
     <>
-      <h1>
-        home
-      </h1>
+      <HomeMain />
     </>
   );
 }
