@@ -1,0 +1,48 @@
+.signUp {
+    margin: 0rem 4rem 3rem;
+    background-color: #E6EDDF;
+    border-radius: 1rem;
+    padding: 3rem 2rem;
+    min-height: 248px;
+
+    display: flex;
+
+    .description {
+        flex: 5;
+        padding-right: 3rem;
+
+        h2 {
+            font-size: 2rem;
+        }
+
+        p {
+            font-size: 1.063rem;
+        }
+    }
+
+    form {
+        flex: 8;
+        place-self: center;
+
+        display: flex;
+        gap: 1rem;
+        justify-content: end;
+
+        input {
+            width: 15.25rem;
+            padding: 1rem;
+            border: none;
+            border-radius: 0.5rem;
+        }
+
+        button {
+            width: 7rem;
+            border-radius: 2rem;
+            text-align: left;
+            padding-left: 1rem;
+            color: #fff;
+            border: none;
+            background-color: #193F32;
+        }
+    }
+}

@@ -1,5 +1,6 @@
 import React from 'react'
 import fetchAnEndpoint from '../../fetch/fetch'
+import './about.scss'
 
 export default async function About() {
 

@@ -1,9 +1,10 @@
 import React from 'react'
+import './signUp.scss'
 
 export default function SignUp() {
     return (
         <>
-            <section>
+            <section className='signUp'>
                 <div className="description">
                     <h2>Tilmeld dig vores nyhedsbrev</h2>
                     <p>

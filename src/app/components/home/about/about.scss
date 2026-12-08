@@ -1,0 +1,26 @@
+.aboutUs {
+    margin: 0 4rem 3rem;
+
+    display: flex;
+    gap: 1rem;
+
+    div {
+        background-color: #fff;
+        border: 1px solid #D5DFD1;
+        border-radius: 2rem;
+        padding: 2rem;
+        min-height: 41px;
+        width: 26313rem;
+
+        h3 {
+            font-size: 1.688rem;
+            padding-bottom: 1rem;
+            color: #193F32;
+        }
+
+        p {
+            font-size: 1.063rem;
+            color: #41574C;
+        }
+    }
+}
