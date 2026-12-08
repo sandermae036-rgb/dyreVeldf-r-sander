@@ -1,0 +1,59 @@
+.animals {
+    margin: 0 4rem 3rem;
+
+    &--headline {
+        justify-content: space-between;
+        display: flex;
+        padding-bottom: 1rem;
+
+        h2 {
+            color: #193F32;
+            font-size: 1.75rem;
+        }
+
+        p {
+            color: #41574C;
+            font-size: 1rem;
+        }
+    }
+
+    &__shwocase {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 2rem;
+
+        .animal {
+            background-color: #fff;
+            padding: 1rem;
+            border: 1px solid #D5DFD1;
+            border-radius: 2rem;
+
+            figure {
+
+                padding-bottom: 1rem;
+
+                img {
+                    border-radius: 1rem;
+                    aspect-ratio: 2/1;
+                    object-fit: cover;
+                }
+            }
+
+            h3 {
+                padding-bottom: 1rem;
+                color: #193F32;
+                font-size: 1.625rem;
+            }
+
+            p {
+                color: #41574C;
+                font-size: 1rem;
+            }
+
+            .timeAtInternate {
+                font-size: 0.875rem;
+                font-weight: bold;
+            }
+        }
+    }
+}
