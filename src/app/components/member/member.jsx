@@ -1,13 +1,20 @@
-import React from 'react'
+import React, { Suspense } from 'react'
 import Hero from '../hero/hero'
+import SignUp from '../signUp/signUp'
 
 export default function Member() {
     return (
         <>
             <main>
-                <Hero heroNumber={1} />
+                <Suspense fallback={<p>Loading...</p>}>
+                    <Hero heroNumber={1} />
+                </Suspense>
 
-                <Hero heroNumber={2} />
+                <SignUp />
+
+                <Suspense fallback={<p>Loading...</p>}>
+                    <Hero heroNumber={2} />
+                </Suspense>
             </main>
         </>
     )
