@@ -1,4 +1,7 @@
 import React from 'react'
+import fetchAnEndpoint from '../../fetch/fetch';
+import Volunter from './volunter';
+import './volunteers.scss'
 
 export default async function BeAmember() {
 
@@ -10,7 +13,11 @@ export default async function BeAmember() {
             <section className='member'>
                 <h2>Bliv frivillig</h2>
 
-                <div></div>
+                <div className='positions'>
+                    {volunteers.map((position, index) => {
+                        return <Volunter key={index} position={position} />
+                    })}
+                </div>
             </section>
         </>
     )

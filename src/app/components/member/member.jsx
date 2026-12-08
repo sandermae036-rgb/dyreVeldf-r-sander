@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react'
 import Hero from '../hero/hero'
 import SignUp from '../signUp/signUp'
+import BeAmember from './beAmember/beAmember'
 
 export default function Member() {
     return (
@@ -8,6 +9,10 @@ export default function Member() {
             <main>
                 <Suspense fallback={<p>Loading...</p>}>
                     <Hero heroNumber={1} />
+                </Suspense>
+
+                <Suspense fallback={<p>Loading...</p>}>
+                    <BeAmember />
                 </Suspense>
 
                 <SignUp />

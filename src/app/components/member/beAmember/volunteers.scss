@@ -1,0 +1,41 @@
+.member {
+    margin: 0 4rem 3rem;
+
+    h2 {
+        padding-bottom: 2rem;
+    }
+
+    .positions {
+        display: flex;
+        gap: 2rem;
+
+        .position {
+            background-color: #fff;
+            flex: 5;
+            padding: 2rem;
+            border-radius: 2rem;
+            border: 1px solid #D5DFD1;
+
+            figure {
+                padding-bottom: 1rem;
+
+                img {
+                    aspect-ratio: 2/1;
+                    border-radius: 1rem;
+                    object-fit: cover;
+                }
+            }
+
+            h3 {
+                font-size: 1.375rem;
+                padding-bottom: 1rem;
+            }
+
+            .ekstra {
+                background-color: #E6EDDF;
+                padding: 1rem;
+                border-radius: 1rem;
+            }
+        }
+    }
+}
