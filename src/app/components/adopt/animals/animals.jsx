@@ -1,12 +1,9 @@
-import React from 'react'
 import fetchAnEndpoint from '../../fetch/fetch'
-import AnimalShowcase from './animalShowcase';
+import ShowMore from '../showMore/showMore';
 
 export default async function Animals() {
 
     const animals = await fetchAnEndpoint("http://localhost:4000/api/v1/animals")
-    console.log(animals);
-
 
     return (
         <>
@@ -21,11 +18,7 @@ export default async function Animals() {
                     </p>
                 </div>
 
-                <div className='animals__shwocase'>
-                    {animals.map((animal, index) => {
-                        return <AnimalShowcase ley={index} animal={animal} />
-                    })}
-                </div>
+                <ShowMore animals={animals} />
             </section>
         </>
     )
