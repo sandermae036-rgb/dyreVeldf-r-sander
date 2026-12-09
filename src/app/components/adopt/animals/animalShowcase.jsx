@@ -2,9 +2,6 @@ import React from 'react'
 
 export default function AnimalShowcase({ animal, keyProp, hiden }) {
 
-    console.log(hiden);
-
-
     return (
 
         <div key={keyProp} className={hiden + " animal " + animal.name}>

@@ -46,3 +46,15 @@
         }
     }
 }
+
+.failures {
+    padding: 0 5rem;
+    padding-bottom: 0px;
+    padding-bottom: 5rem;
+
+    p {
+        color: #ff0000;
+        text-decoration: underline;
+        font-weight: bolder;
+    }
+}

@@ -2,8 +2,6 @@ import React from 'react'
 
 export default function Volunter({ position }) {
 
-    console.log(position);
-
     return (
         <>
             <div className={"position " + position.title}>
