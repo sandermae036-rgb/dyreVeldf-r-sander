@@ -2,6 +2,8 @@
 import React, { useEffect, useState } from 'react'
 import zod from "zod"
 import './signUp.scss'
+import { createPost } from '@/app/actions/firstAction'
+
 
 export default function SignUp() {
     const [errorMessage, setErrorMessage] = useState([])
@@ -11,38 +13,38 @@ export default function SignUp() {
 
     }, [errorMessage, hasSubmit])
 
-    function formValidator(event) {
-        event.preventDefault()
-        SetHasSubmit(true)
+    // function formValidator(event) {
+    //     event.preventDefault()
+    //     SetHasSubmit(true)
 
-        const formData = new FormData(event.target)
-        const name = formData.get("name")
-        const email = formData.get("email")
+    //     const formData = new FormData(event.target)
+    //     const name = formData.get("name")
+    //     const email = formData.get("email")
 
-        // zod validator-----------------------------------------------------------------------------------------------
-        const formSchema = zod.object({
-            name: zod.string().trim().min(2, "atleast two characters, and must not contain numbers").regex(/^[\p{L} ]+$/u, { error: "Name can only contain letters and spaces" }),
-            email: zod.string().trim().pipe(zod.email({ error: "'@' and '.com / .dk'" }).regex(/^[^\s@]+@[^\s@]+\.[^\s@]+$/, { error: "valid email adresse rewrite your email again if the error continues use another email" }))
-        })
+    //     // zod validator-----------------------------------------------------------------------------------------------
+    //     const formSchema = zod.object({
+    //         name: zod.string().trim().min(2, "atleast two characters, and must not contain numbers").regex(/^[\p{L} ]+$/u, { error: "Name can only contain letters and spaces" }),
+    //         email: zod.string().trim().pipe(zod.email({ error: "'@' and '.com / .dk'" }).regex(/^[^\s@]+@[^\s@]+\.[^\s@]+$/, { error: "valid email adresse rewrite your email again if the error continues use another email" }))
+    //     })
 
-        const validateData = formSchema.safeParse({ name, email })
+    //     const validateData = formSchema.safeParse({ name, email })
 
-        if (!validateData.success) {
-            const allErros = zod.flattenError(validateData.error)
+    //     if (!validateData.success) {
+    //         const allErros = zod.flattenError(validateData.error)
 
-            if (allErros.fieldErrors.name != null) {
-                event.target.name.value = ""
-            }
+    //         if (allErros.fieldErrors.name != null) {
+    //             event.target.name.value = ""
+    //         }
 
-            if (allErros.fieldErrors.email != null) {
-                event.target.email.value = ""
-            }
+    //         if (allErros.fieldErrors.email != null) {
+    //             event.target.email.value = ""
+    //         }
 
-            setErrorMessage(allErros.fieldErrors)
-        } else {
-            setErrorMessage({})
-        }
-    }
+    //         setErrorMessage(allErros.fieldErrors)
+    //     } else {
+    //         setErrorMessage({})
+    //     }
+    // }
 
 
     return (
@@ -55,9 +57,11 @@ export default function SignUp() {
                     </p>
                 </div>
 
-                <form action="#" method="post" onSubmit={(event) => formValidator(event)}>
+                <form action={createPost} /*onSubmit={(event) => formValidator(event)}*/>
+                    <label htmlFor="name" className='sr-only'>email</label>
                     <input type="text" name="name" placeholder="Navn" />
 
+                    <label htmlFor="email" className='sr-only'>email</label>
                     <input type="text" name="email" placeholder="Email" />
 
                     <button type="submit">
