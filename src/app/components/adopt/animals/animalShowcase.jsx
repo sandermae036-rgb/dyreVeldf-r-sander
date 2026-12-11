@@ -1,19 +1,23 @@
+import Link from 'next/link'
 import React from 'react'
 
 export default function AnimalShowcase({ animal, keyProp, hiden }) {
 
     return (
 
-        <div key={keyProp} className={hiden + " animal " + animal.name}>
-            <figure>
-                <img src={animal.asset.url} alt={animal.name} />
-            </figure>
+        <Link href="/details">
 
-            <h3>{animal.name}</h3>
+            <div key={keyProp} className={hiden + " animal " + animal.name}>
+                <figure>
+                    <img src={animal.asset.url} alt={animal.name} />
+                </figure>
 
-            <p>{animal.description}</p>
+                <h3>{animal.name}</h3>
 
-            <p className='timeAtInternate'>{"Været på internat i 12 dage"}</p>
-        </div>
+                <p>{animal.description}</p>
+
+                <p className='timeAtInternate'>{"Været på internat i 12 dage"}</p>
+            </div>
+        </Link>
     )
 }

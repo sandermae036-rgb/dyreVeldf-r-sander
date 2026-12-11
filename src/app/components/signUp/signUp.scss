@@ -21,28 +21,32 @@
     }
 
     form {
-        flex: 8;
+        flex: 6;
         place-self: center;
 
         display: flex;
-        gap: 1rem;
         justify-content: end;
 
-        input {
-            width: 15.25rem;
-            padding: 1rem;
-            border: none;
-            border-radius: 0.5rem;
+        div {
+            width: 100%;
+
+            input {
+                width: 17.25rem;
+                padding: 1rem;
+                border: none;
+                border-radius: 0.5rem;
+            }
         }
 
         button {
-            width: 7rem;
+            width: 13rem;
             border-radius: 2rem;
             text-align: left;
             padding-left: 1rem;
             color: #fff;
             border: none;
             background-color: #193F32;
+            max-height: 3rem;
         }
 
         button:hover {
@@ -52,17 +56,6 @@
     }
 }
 
-.failures {
-    padding: 0 5rem;
-    padding-bottom: 0px;
-    padding-bottom: 5rem;
-
-    p {
-        color: #ff0000;
-        text-decoration: underline;
-        font-weight: bolder;
-    }
-}
 
 .sr-only {
     position: absolute;
@@ -73,4 +66,12 @@
     overflow: hidden;
     clip-path: inset(50%);
     border: 0;
+}
+
+.error {
+    width: 76%;
+    color: #ff0000;
+    text-decoration: underline;
+    font-weight: bolder;
+
 }
