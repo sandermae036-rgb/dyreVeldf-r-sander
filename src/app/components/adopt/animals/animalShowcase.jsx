@@ -5,7 +5,7 @@ export default function AnimalShowcase({ animal, keyProp, hiden }) {
 
     return (
 
-        <Link href="/details">
+        <Link href={"/details?id=" + animal.id}>
 
             <div key={keyProp} className={hiden + " animal " + animal.name}>
                 <figure>
