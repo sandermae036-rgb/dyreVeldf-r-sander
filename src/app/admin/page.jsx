@@ -1,44 +1,18 @@
-"use client"
-import React, { useActionState } from 'react'
-import './admin.scss'
-import { LoginAction } from '../actions/loginAction';
+import auth from '@/libAuth'
+import React from 'react'
+import { requirePageUser } from '@/libAuth/permision';
 
-export default function OnlyAdminHereHHHFM() {
+export default async function AdminPage() {
 
-    const initialState = {
-        name: "",
-        password: "",
-        allErros: null,
-    }
+    await requirePageUser()
 
-    const [state, submitAction, isPending] = useActionState(LoginAction, initialState);
+    let user = await auth()
+    console.log(user);
+
 
     return (
         <>
-            <section className='logind'>
-
-                <h2>
-                    Log ind på din konto
-                </h2>
-
-                <form action={submitAction} /*onSubmit={(event) => formValidator(event)}*/>
-                    <div>
-                        <label htmlFor="username" className='sr-only'>Username</label>
-                        <input type="text" name="username" placeholder="Username" />
-                        {state.allErros?.email && (<p className='error'>{state.allErros.email},</p>)}
-                    </div>
-
-                    <div>
-                        <label htmlFor="password" className='sr-only'>Password</label>
-                        <input type="text" name="password" placeholder="Password" />
-                        {state.allErros?.password && (<p className='error'>{state.allErros.password},</p>)}
-                    </div>
-
-                    <button type="submit">
-                        Log ind
-                    </button>
-                </form>
-            </section>
+            <h1>admin page</h1>
         </>
     )
 }
