@@ -1,6 +1,6 @@
-import auth from '@/libAuth'
+import auth from '@/lib/auth'
 import React from 'react'
-import { requirePageUser } from '@/libAuth/permision';
+import { requirePageUser } from '@/lib/auth/permision';
 
 export default async function AdminPage() {
 
