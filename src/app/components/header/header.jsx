@@ -34,7 +34,7 @@ export default async function Header() {
                             <Link href="/adopt" >Adopter et dyr</Link>
                         </HeaderLiLink>
 
-                        <Suspense >
+                        <Suspense fallback={<p>loading...</p>}>
                             <LogOutButtonWrapper />
                         </Suspense>
                     </ul>

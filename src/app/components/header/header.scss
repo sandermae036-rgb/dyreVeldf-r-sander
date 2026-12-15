@@ -23,12 +23,12 @@ header {
     }
 
     nav {
-
         width: 30%;
 
         ul {
             display: flex;
-            justify-content: space-between;
+            justify-content: end;
+            gap: 2rem;
 
             height: 100%;
 

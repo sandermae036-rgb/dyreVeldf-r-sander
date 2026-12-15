@@ -11,7 +11,6 @@ export default async function LogOutButtonWrapper() {
             {(acces != null) ? <li>
                 <LogOutButton />
             </li> : ""}
-
         </>
     )
 }
