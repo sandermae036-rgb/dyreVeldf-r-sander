@@ -1,12 +1,10 @@
-"use client";
-
 import Link from 'next/link'
 import './header.scss'
-import { usePathname } from 'next/navigation';
+import LogOutButtonWrapper from './extraContent/logOutButtonWrapper';
+import HeaderLiLink from './headerLiLink';
+import { Suspense } from 'react';
 
-export default function Header() {
-    const path = usePathname()
-
+export default async function Header() {
     return (
         <>
             <header>
@@ -24,17 +22,21 @@ export default function Header() {
 
                 <nav>
                     <ul>
-                        <li className={path === '/' ? 'currentPage' : ''}>
+                        <HeaderLiLink link={"/"}>
                             <Link href="/" >Hjem</Link>
-                        </li>
+                        </HeaderLiLink>
 
-                        <li className={path === '/member' ? 'currentPage' : ''}>
+                        <HeaderLiLink link={"/member"}>
                             <Link href="/member" >Bliv frivilig</Link>
-                        </li>
+                        </HeaderLiLink>
 
-                        <li className={path === '/adopt' ? 'currentPage' : ''}>
+                        <HeaderLiLink link={"/adopt"}>
                             <Link href="/adopt" >Adopter et dyr</Link>
-                        </li>
+                        </HeaderLiLink>
+
+                        <Suspense >
+                            <LogOutButtonWrapper />
+                        </Suspense>
                     </ul>
                 </nav>
             </header>
