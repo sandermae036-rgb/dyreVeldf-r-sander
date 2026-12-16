@@ -6,32 +6,29 @@ import { LogOutFunction } from './logOutFunction'
 
 export default function LogOutButton() {
 
-    const [youSureVisibility, setYouSureVisibility] = useState(false)
-    const [permision, setPermision] = useState(false)
-    console.log(permision);
-
     return (
         <>
-            <button className='logOut' onClick={() => setYouSureVisibility(true)}>
+            <button className='logOut' command="show-modal" commandfor="my-dialog">
                 Log Ud
             </button>
 
-            <div className={`permision ${youSureVisibility ? "" : "hidden"}`}>
+            {/* pop up warning ----------------------------------------------------------------------------------------------- */}
+            <dialog className="permision" id="my-dialog">
                 <h2>Are you sure? </h2>
                 <p>
                     you'll need to login again to enter Admin again?
                 </p>
 
-                <div className='coices'>
-                    <button onClick={() => setYouSureVisibility(false)}>
+                <div className='choices'>
+                    <button command="close" commandfor="my-dialog" >
                         No take me back
                     </button>
 
-                    <button onClick={() => { setPermision(true), LogOutFunction(), setYouSureVisibility(false) }}>
+                    <button onClick={() => LogOutFunction()}>
                         yes i am sure
                     </button>
                 </div>
-            </div>
+            </dialog>
 
         </>
     )

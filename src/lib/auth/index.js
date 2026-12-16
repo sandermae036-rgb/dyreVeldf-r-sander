@@ -21,5 +21,6 @@ export default async function auth() {
     let user = await response.json()
     console.log(user);
 
+
     return { user }
 }

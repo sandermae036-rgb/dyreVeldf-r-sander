@@ -2,6 +2,7 @@ import React from 'react'
 import './admin.scss'
 import fetchAnEndpoint from '../fetch/fetch'
 import AnimalSettings from './additionalContent/animalSettings'
+import AddAnimal from './functionality/addAnimal'
 
 export default async function Admin() {
 
@@ -15,9 +16,7 @@ export default async function Admin() {
 
                     <h2>Admin</h2>
 
-                    <button>
-                        Tilføj dyr
-                    </button>
+                    <AddAnimal />
                 </div>
 
                 <div className='animalSettings__animals'>

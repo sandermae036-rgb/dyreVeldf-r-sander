@@ -7,6 +7,6 @@ export async function LogOutFunction() {
 
     if (requireUser != null) {
         const cookieStore = await cookies()
-        const token = cookieStore.delete("accesToken")?.value
+        const token = cookieStore.delete("accesToken")
     }
 }
