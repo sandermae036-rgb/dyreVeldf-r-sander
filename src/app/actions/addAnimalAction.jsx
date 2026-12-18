@@ -46,7 +46,7 @@ export async function AddAnimalAction(prevState, formData) {
             "Content-Type": "application/json",
             "Authorization": `Bearer ${accesToken}`
         },
-        body: JSON.stringify({ ...validated.data, assetId }),
+        body: JSON.stringify({ ...validated.data, assetId: asset.id }),
 
     })
 
