@@ -11,7 +11,9 @@ export default async function AdminPage() {
 
     return (
         <>
-            <Admin />
+            {(user != null) ?
+                <Admin /> : <p>you do not have authorization</p>
+            }
         </>
     )
 }

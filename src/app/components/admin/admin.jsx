@@ -2,7 +2,7 @@ import React from 'react'
 import './admin.scss'
 import fetchAnEndpoint from '../fetch/fetch'
 import AnimalSettings from './additionalContent/animalSettings'
-import AddAnimal from './functionality/addAnimal'
+import AddAnimal from './functionality/addAnimal/addAnimal'
 
 export default async function Admin() {
 
