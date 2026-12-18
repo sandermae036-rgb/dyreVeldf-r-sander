@@ -1,12 +1,16 @@
-import React from 'react'
 import './admin.scss'
 import fetchAnEndpoint from '../fetch/fetch'
 import AnimalSettings from './additionalContent/animalSettings'
 import AddAnimal from './functionality/addAnimal/addAnimal'
 
+export async function getAllAnimals() {
+    return await fetchAnEndpoint("http://localhost:4000/api/v1/animals")
+}
+
+
 export default async function Admin() {
 
-    const animals = await fetchAnEndpoint("http://localhost:4000/api/v1/animals")
+    const animals = await getAllAnimals()
 
     return (
         <>

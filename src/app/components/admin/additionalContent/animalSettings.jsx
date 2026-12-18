@@ -1,4 +1,5 @@
 import React from 'react'
+import EditAnimal from '../functionality/editAnimal/editAnimal'
 
 export default function AnimalSettings({ animal }) {
 
@@ -14,7 +15,7 @@ export default function AnimalSettings({ animal }) {
                 </div>
 
                 <div className='animal__settings'>
-                    <button>Rediger</button>
+                    <EditAnimal animal={animal} />
 
                     <button className='animal__settings--delete'>Slet</button>
                 </div>
